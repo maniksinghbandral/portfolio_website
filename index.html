@@ -1,0 +1,811 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Portfolio - Manik Singh Bandral</title>
+  <meta content="" name="description">
+  <meta content="" name="keywords">
+
+  <!-- Favicons -->
+  <link href="assets/img/favicon.png" rel="icon">
+  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+
+  <!-- Main CSS File -->
+  <link href="assets/css/main.css" rel="stylesheet">
+
+ 
+</head>
+
+<body class="index-page">
+
+  <header id="header" class="header dark-background d-flex flex-column">
+    <i class="header-toggle d-xl-none bi bi-list"></i>
+
+    <div class="profile-img">
+      <img src="assets/img/my-profile-img.jpg" alt="" class="img-fluid rounded-circle">
+    </div>
+
+    <a href="index.html" class="logo d-flex align-items-center justify-content-center">
+      <!-- Uncomment the line below if you also wish to use an image logo -->
+      <!-- <img src="assets/img/logo.png" alt=""> -->
+      <h1 class="sitename">Other Profiles</h1>
+    </a>
+
+    <div class="social-links text-center">
+      <a href="https://learn.microsoft.com/en-us/users/maniksingh-9864/" class=""><i class="bi bi-microsoft"></i></a>
+      <a href="https://wa.link/e3uw86" class="whatsapp"><i class="bi bi-whatsapp"></i></a>
+      <a href="mailto:hiremaniksingh@gmail.com" class="email"><i class="bi bi-envelope-at-fill"></i></i></a>
+      <a href="https://www.linkedin.com/in/manik-singh-23585b194/" class="linkedin"><i class="bi bi-linkedin"></i></a>
+    </div>
+
+    <nav id="navmenu" class="navmenu">
+      <ul>
+        <li><a href="#hero" class="active"><i class="bi bi-house navicon"></i>Home</a></li>
+        <li><a href="#about"><i class="bi bi-person navicon"></i> About</a></li>
+        <li><a href="#resume"><i class="bi bi-file-earmark-text navicon"></i> Resume</a></li>
+        <li><a href="#Licenses"><i class="bi bi-images navicon"></i> Certifications</a></li>
+        <li><a href="#services"><i class="bi bi-hdd-stack navicon"></i> Key Skills</a></li>
+       
+        <li><a href="#contact"><i class="bi bi-envelope navicon"></i> Contact</a></li>
+      </ul>
+    </nav>
+
+  </header>
+
+  <main class="main">
+
+    <!-- Hero Section -->
+<section id="hero" class="hero section dark-background">
+
+    <!-- Background Video -->
+    <video
+        class="hero-video"
+        data-aos="fade-in"
+        autoplay
+        muted
+        loop
+        playsinline
+    >
+        <source src="assets/img/heroVD.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+    </video>
+
+    <!-- Content -->
+    <div class="container" data-aos="fade-up" data-aos-delay="100">
+        <h1>Manik Singh Bandral</h1>
+        <p>
+            I'm
+            <span class="typed" data-typed-items="Azure and Office Administrator, System and Server Administrator, Cyber Security Analyst, Network and Security Engineer">
+                Azure and Office Administrator
+            </span>
+        </p>
+    </div>
+
+    <!-- CSS (kept inside same section) -->
+    <style>
+        #hero {
+            position: relative;
+            min-height: 100vh;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+        }
+
+        /* Video styling */
+        #hero .hero-video {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            filter: blur(6px);
+            transform: scale(1.08); /* avoids edge blur gaps */
+            z-index: 1;
+        }
+
+        /* Dark overlay for better readability */
+        #hero::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.55);
+            z-index: 2;
+        }
+
+        /* Foreground content */
+        #hero .container {
+            position: relative;
+            z-index: 3;
+            color: #fff;
+            text-align: center;
+        }
+
+        #hero h1 {
+            font-size: 5rem;
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+
+        #hero p {
+            font-size: 2rem;
+        }
+    </style>
+
+</section>
+
+
+
+
+    <br><br><br>
+    
+    <h1 style="text-align: center; color: #000000;">Let's schedule time to talk!</h1>
+
+    
+    <section id="" class="services section">      
+      <div class="container">
+
+        <div class="row gy-4">
+
+          <div class="col-lg-4 col-md-6 service-item d-flex" data-aos="fade-up" data-aos-delay="100">       
+            
+
+
+          </div>
+          <!-- End Service Item -->
+
+          <div class="col-lg-4 col-md-6 service-item d-flex" data-aos="fade-up" data-aos-delay="200">
+            <div style="
+            display: inline-block;
+            cursor: pointer;
+            text-align: center;
+            transition: transform 0.3s ease, filter 0.3s ease;
+            border-radius: 10px;
+        " 
+        onmouseover="this.style.transform='scale(1.1)'; this.style.filter='drop-shadow(0 0 20px rgba(0, 174, 255, 1))';"
+        onmouseout="this.style.transform='scale(1)'; this.style.filter='drop-shadow(0 0 0px rgba(0, 174, 255, 0))';">
+           <a href="https://calendly.com/hiremaniksingh/30min"> <img src="assets/img/booking.png" alt="Book a Meeting" style="width: 350px; height: auto; border-radius: 10px;"></a>
+        </div>
+      
+          </div><!-- End Service Item -->
+
+          <div class="col-lg-4 col-md-6 service-item d-flex" data-aos="fade-up" data-aos-delay="300">
+          
+           
+          </div><!-- End Service Item -->
+
+         
+
+        </div>
+
+
+        
+      </div>
+
+    </section><!-- /Services Section -->
+
+
+    <!-- About Section -->
+    <section id="about" class="about section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>About</h2>
+      
+        <div style="width: 100%; max-width: 1200px; background: #fff; padding: 20px; border-radius: 8px; box-shadow: 0 0 10px rgba(0, 0, 0, 0.1); font-family: Arial, sans-serif; margin: 20px auto;">
+
+          <h1 style="text-align: center; color: #333;">Azure Administrator | IT Infrastructure Engineer | System Administrator | Cybersecurity | Office Admin MS365 | SIEM | IRM</h1>
+      
+          <p style="font-size: 16px; color: #555;">As a results-driven IT Engineer with over <strong>3 years of experience</strong>, I specialize in providing secure, scalable, and efficient IT solutions for businesses across the US and UK. My expertise spans <span style="color: #007BFF; font-weight: bold;">Microsoft 365, Azure AD, Intune, network security, and compliance</span>, ensuring smooth IT operations and security optimization.</p>
+      
+          <h2 style="color: #444; border-bottom: 2px solid #007BFF; padding-bottom: 5px;">Core Expertise:</h2>
+          <ul style="list-style-type: none; padding: 0; color: #333; font-size: 16px;">
+              <li><strong style="color: #007BFF;">Cloud & Security:</strong> Microsoft 365 Administration, Azure AD, IAM, MFA, DLP, Defender, SCCM, AVD-VDI</li>
+              <li><strong style="color: #007BFF;">Network & IT Infrastructure:</strong> Firewall management (SonicWall, Meraki), VLANs, LAN/WAN, Switching, Routing</li>
+              <li><strong style="color: #007BFF;">Endpoint & Compliance:</strong> Microsoft Intune, security policies, email authentication (SPF, DKIM, DMARC), device management</li>
+              <li><strong style="color: #007BFF;">Security & Incident Response:</strong> SIEM tools, phishing simulations, threat monitoring, and risk assessments</li>
+              <li><strong style="color: #007BFF;">Backup & Recovery:</strong> N-central, Acronis, OneDrive, Altaro, Azure Storage</li>
+          </ul>
+      
+          <p style="font-size: 16px; color: #555;">I bring a proactive approach to IT security and governance, ensuring robust security frameworks that align with business objectives. My hands-on experience includes working with MSPs, troubleshooting IT environments, and leading security-focused projects such as <strong>Mastercard Cybersecurity Job Simulation</strong> and <strong>ANZ Australia Cyber Security Management</strong>. I also have experience mitigating threats and improving security awareness.</p>
+      
+      </div>
+
+      </div><!-- End Section Title -->
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row gy-4 justify-content-center">
+          <div class="col-lg-4">
+            <img src="assets/img/my-profile-img.jpg" class="img-fluid" alt="">
+          </div>
+          <div class="col-lg-8 content">
+            <h2>System &amp; Server Administrator</h2>
+            <p class="py-3">
+              As a System and Server Administrator, I am responsible for the installation, configuration, maintenance, and overall operation of our organization's server and computer systems. I ensure that these systems are operating efficiently, securely, and reliably. My tasks include managing system performance, troubleshooting issues, implementing security protocols, conducting regular backups, and managing user access and permissions. I also play a key role in planning and implementing upgrades and updates to hardware and software, ensuring minimal disruption to operations. Essentially, I ensure the smooth functioning and security of our organization's IT infrastructure.            </p>
+            
+
+            <h2>Microsoft 365 &amp; Azure Administrator</h2>
+            <p class="py-3">
+              Handling basic support and troubleshooting, user management, system monitoring, and basic configuration tasks, ensuring the smooth operation of these services. Also, taking on more complex issues, advanced configurations, deployment, and security management, while also optimizing system performance and conducting regular audits and updates. Altogether, we focused on maintain and secure an organization's Microsoft 365 and Azure environments at different levels of responsibility and complexity.
+            </p>
+          </div>
+        </div>
+
+      </div>
+
+
+      <div style="display: flex; justify-content: center; align-items: center; height: 10vh;">
+        <a href="https://www.linkedin.com/in/manik-singh-23585b194/" class="linkedin">
+        <button style="padding: 10px 20px; background-color: #0077b5; color: white; border: none; border-radius: 5px; font-size: 16px"><i class="bi bi-linkedin"></i> Visit my Linkedin Profile</button>
+        </a>
+
+      </div>
+
+    </section><!-- /About Section -->
+
+
+    
+    <!-- AUTO SLIDING CAROUSEL CONTAINER -->
+<div class="auto-carousel">
+
+    <!-- Slides -->
+    <div class="auto-carousel-track">
+        <img src="assets/cert/ms900.png" alt="Slide 1">
+        <img src="assets/cert/sc300.png" alt="Slide 2">
+        <img src="assets/img/portfolio/cert5.jpg" alt="Slide 3">
+                <img src="assets/img/portfolio/cert5.jpg" alt="Slide 3">
+        <img src="assets/img/portfolio/cert8.jpg" alt="Slide 3">
+        <img src="assets/img/portfolio/cert9.jpg" alt="Slide 3">
+        <img src="assets/img/portfolio/cert10.jpg" alt="Slide 3">
+
+    </div>
+
+    <!-- Styles -->
+    <style>
+        .auto-carousel {
+            width: 100%;
+            max-width: 1300px;
+            height: 700px;
+            margin: 60px auto;
+            overflow: hidden;
+            border-radius: 14px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+            position: relative;
+            background: #ffffff;
+        }
+
+        .auto-carousel-track {
+            display: flex;
+            width: 100%;
+            height: 100%;
+            transition: transform 0.8s ease-in-out;
+        }
+
+        .auto-carousel img {
+            min-width: 100%;
+            height: 100%;
+            object-fit:contain;
+            user-select: none;
+        }
+    </style>
+
+    <!-- Script -->
+    <script>
+        (function () {
+            const track = document.querySelector('.auto-carousel-track');
+            const slides = track.children;
+            let index = 0;
+
+            setInterval(() => {
+                index = (index + 1) % slides.length;
+                track.style.transform = `translateX(-${index * 100}%)`;
+            }, 2000); // 2 seconds
+        })();
+    </script>
+
+</div>
+<!-- END CAROUSEL -->
+
+
+    <!-- Resume Section -->
+    <section id="resume" class="resume section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Professional Experience</h2>
+        <p>Here is a short and summerised version of my resume with all the detailed experience till now I have in the industry.</p>
+      </div><!-- End Section Title -->
+
+      <div class="container">
+
+        <div class="row">
+
+          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
+            <h3 class="resume-title">Sumary</h3>
+
+<!----------------------------------------------------------------------------------->
+
+
+        <div class="resume-item pb-0">
+              <h4>Freelance System Administrator & Security Engineer </h4>
+              <h5>Apr. 2025 - Present</h5>
+              <p><em>Independent Consultant</em></p>
+              <ul>
+
+<li>Delivered Microsoft 365 and Intune administration for US and Australian clients</li>
+<li>Implemented Windows Autopilot for secure zero-touch device provisioning </li>
+<li>Designed internal security baselines including MFA, Conditional Access, and BitLocker </li>
+<li>Managed Windows Server, AD, DNS, DHCP, and backup operations </li>
+<li>Configured email security and Defender for Office 365 protections </li>
+<li>Performed security monitoring, incident response, and endpoint hardening</li> 
+<li>Provided remote Tier 2/3 system administration and security support</li>
+
+              </ul>
+            </div><!-- Edn Resume Item -->
+
+            <div class="resume-item pb-0">
+              <h4>IT Infrastructure & Security Engineer</h4>
+              <h5>Dec. 2023 - Apr 2025</h5>
+              <p><em>RVS iGlobal - White Label Service Provider</em></p>
+              <ul>
+<li>Demonstrated expertise in Windows Server management by ensuring
+high availability, optimal security and managing backup. </li>
+<li>Exhibited proficiency in Active Directory and Azure AD administration to
+enforce security and compliance.</li>
+<li>Excelled in Microsoft Intune policy deployment for enhancing endpoint
+security and device compliance.</li>
+<li>Advanced implementation of security best practices such as MFA and
+Conditional Access to bolster security posture.</li>
+<li>Utilized SIEM tools effectively for monitoring security alerts and
+conducting forensic analysis.</li>
+<li>Optimized network systems and security settings through effective
+configuration of firewall rules and VLANs.
+<li>Delivered high-level technical support for Windows, networking, and cloud
+security issues.</li>
+              </ul>
+            </div><!-- Edn Resume Item -->
+
+                      <div class="resume-item pb-0">
+              <h4>IT Support & Help Desk Engineer</h4>
+              <h5>Dec. 2022 - Dec 2023</h5>
+              <p><em>RVS iGlobal - White Label Service Provider</em></p>
+              <ul>
+<li>Administered Microsoft 365, Email Security and Network Security Policies, Windows Server, and network security policies for enterprise users.</li>
+<li>Configured and managed email security settings (SPF, DKIM, DMARC) to prevent phishing and email spoofing. </li>
+<li>Provided remote troubleshooting andsupport for VPN, DNS, DHCP, HTTP/HTTPS, TLS and system performance issues.</li>
+<li>Assisted in security compliance audits, risk assessments, and IT policy documentation.</li>
+              </ul>
+            </div><!-- Edn Resume Item -->
+           
+
+          </div>
+
+          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
+
+<br><br><br><br><br><br>
+            <div class="resume-item">
+              <h4>Other Experience</h4>
+
+              <ul>
+                <li>Managed Network Infrastructure and MS O365 for 500+ European Clients, ensuring minimal downtime and optimal system performance.</li>
+                <li>Professionally handled and resolved P1 and P2 incidents within SLA timeframes, utilizing ITIL Incident Management best practices.</li>
+                <li>Performed Root Cause Analysis (RCA) for recurring issues, documenting solutions for knowledge base improvement and reducing future incident occurrences.</li>
+                <li>Troubleshooting of Firewalls related issues like security policy, Firewall performance, DHCP, DNS, and NAT related issues.</li>
+                <li>Collaborated with cross-functional teams to implement Change Management procedures, ensuring seamless deployment of updates and enhancements to critical systems.</li>
+                <li>Troubleshoot and actively worked on modifications over domain controllers, MS Exchange Servers, Intranet, LAN/WAN network, and proxy servers.</li>
+                <li>Automated daily backup processes and critical patch deployments, aligning with Service Continuity Management to ensure data integrity and system reliability.</li>
+                <li>Performed daily backups of clients' machines with 100% efficiency, ensuring data security, data reliability, and quick recovery in case of failures.</li>
+                <li>Enhanced application uptime for B2B and B2C software by optimizing infrastructure and eliminating bottlenecks.</li>
+                <li>Successfully mitigated and resolved major cyberattacks (phishing, malware, DDoS), adhering to ITIL Event Management principles and ensuring business continuity.</li>
+              </ul>
+            </div><!-- Edn Resume Item -->
+
+           <!-- Edn Resume Item -->
+
+          </div>
+
+          <section id="" class="services section">      
+            <div class="container">
+      
+              <div class="row gy-4">
+      
+                <div class="col-lg-4 col-md-6 service-item d-flex" data-aos="fade-up" data-aos-delay="100">                             
+                </div>
+                <!-- End Service Item -->
+      
+                <div class="col-lg-4 col-md-6 service-item d-flex" data-aos="fade-up" data-aos-delay="200">
+                  <div class="icon flex-shrink-0"><i class="bi bi-card-checklist"></i></div>
+                  <div>
+                    <h4 class="title"><a href="assets/resume.pdf" class="stretched-link">Download Complete Resume</a></h4>
+                    <p class="description">Download the resume in pdf format here</p>                    
+                  </div>
+                </div><!-- End Service Item -->
+      
+                <div class="col-lg-4 col-md-6 service-item d-flex" data-aos="fade-up" data-aos-delay="300">
+                  
+                 
+                </div><!-- End Service Item -->
+      
+               
+      
+              </div>
+      
+
+              
+            </div>
+      
+          </section><!-- /Services Section -->
+
+  <!-- Hero Section -->
+
+          
+        </div>
+
+      </div>
+
+    </section><!-- /Resume Section -->
+
+    
+
+
+
+    
+  
+
+<!-- Portfolio Section -->
+<section id="Licenses" class="portfolio section light-background">
+
+  <!-- Section Title -->
+  <div class="container section-title" data-aos="fade-up">
+    <h2>Licenses and Certifications</h2>
+  </div><!-- End Section Title -->
+
+  <div class="container">
+
+    <div class="isotope-layout" data-default-filter="*" data-layout="masonry" data-sort="original-order">
+
+     
+
+      <div class="row gy-4 isotope-container" data-aos="fade-up" data-aos-delay="200">
+
+        <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-app">
+          <div class="portfolio-content h-100">
+            <img src="assets/img/portfolio/cert1.jpg" class="img-fluid" alt="">
+            <div class="portfolio-info">
+              
+              
+            </div>
+          </div>
+        </div><!-- End Portfolio Item -->
+
+        <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-product">
+          <div class="portfolio-content h-100">
+            <img src="assets/img/portfolio/cert2.jpg" class="img-fluid" alt="">
+            <div class="portfolio-info">
+             
+              <a href="assets/img/portfolio/cert2.jpg" title="Product 1" data-gallery="portfolio-gallery-product" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
+            </div>
+          </div>
+        </div><!-- End Portfolio Item -->
+
+        <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-branding">
+          <div class="portfolio-content h-100">
+            <img src="assets/img/portfolio/cert3.jpg" class="img-fluid" alt="">
+            <div class="portfolio-info">
+            
+              <a href="assets/img/portfolio/cert3.jpg" title="Branding 1" data-gallery="portfolio-gallery-branding" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
+            </div>
+          </div>
+        </div><!-- End Portfolio Item -->
+
+        <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-books">
+          <div class="portfolio-content h-100">
+            <img src="assets/img/portfolio/cert4.jpg" class="img-fluid" alt="">
+            <div class="portfolio-info">
+            
+              <a href="assets/img/portfolio/cert4.jpg" title="Branding 1" data-gallery="portfolio-gallery-book" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
+            </div>
+          </div>
+        </div><!-- End Portfolio Item -->
+
+        <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-app">
+          <div class="portfolio-content h-100">
+            <img src="assets/img/portfolio/cert5.jpg" class="img-fluid" alt="">
+            <div class="portfolio-info">
+          
+              <a href="assets/img/portfolio/cert5.jpg" title="App 2" data-gallery="portfolio-gallery-app" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
+            </div>
+          </div>
+        </div><!-- End Portfolio Item -->
+
+        <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-product">
+          <div class="portfolio-content h-100">
+            <img src="assets/img/portfolio/cert7.jpg" class="img-fluid" alt="">
+            <div class="portfolio-info">
+         
+              <a href="assets/img/portfolio/cert7.jpg" title="Product 2" data-gallery="portfolio-gallery-product" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
+            </div>
+          </div>
+        </div><!-- End Portfolio Item -->
+
+        <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-branding">
+          <div class="portfolio-content h-100">
+            <img src="assets/img/portfolio/cert8.jpg" class="img-fluid" alt="">
+            <div class="portfolio-info">
+           
+              <a href="assets/img/portfolio/cert8.jpg" title="Branding 2" data-gallery="portfolio-gallery-branding" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
+            </div>
+          </div>
+        </div><!-- End Portfolio Item -->
+
+        <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-books">
+          <div class="portfolio-content h-100">
+            <img src="assets/img/portfolio/cert9.jpg" class="img-fluid" alt="">
+            <div class="portfolio-info">
+          
+              <a href="assets/img/portfolio/cert9.jpg" title="Branding 2" data-gallery="portfolio-gallery-book" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
+            </div>
+          </div>
+        </div><!-- End Portfolio Item -->
+
+        <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-app">
+          <div class="portfolio-content h-100">
+            <img src="assets/img/portfolio/cert10.jpg" class="img-fluid" alt="">
+            <div class="portfolio-info">
+          
+              <a href="assets/img/portfolio/cert10.jpg" title="App 3" data-gallery="portfolio-gallery-app" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
+            </div>
+          </div>
+        </div><!-- End Portfolio Item -->
+
+        <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-app">
+          <div class="portfolio-content h-100">
+            <img src="assets/img/portfolio/CCNA.png" class="img-fluid" alt="">
+            <div class="portfolio-info">
+          
+              <a href="assets/img/portfolio/CCNA.png" title="App 3" data-gallery="portfolio-gallery-app" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
+            </div>
+          </div>
+        </div><!-- End Portfolio Item -->
+
+
+
+        <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-app">
+          <div class="portfolio-content h-100">
+            <img src="assets/img/portfolio/Microsoft Security Essentials.jpg" class="img-fluid" alt="">
+            <div class="portfolio-info">
+          
+              <a href="assets/img/portfolio/Microsoft Security Essentials.jpg" title="App 3" data-gallery="portfolio-gallery-app" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
+            </div>
+          </div>
+        </div><!-- End Portfolio Item -->
+
+
+        <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-app">
+          <div class="portfolio-content h-100">
+            <img src="assets/img/portfolio/LetsDefend_io__SIEM_101.png" class="img-fluid" alt="">
+            <div class="portfolio-info">
+          
+              <a href="assets/img/portfolio/LetsDefend_io__SIEM_101.png" title="App 3" data-gallery="portfolio-gallery-app" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
+            </div>
+          </div>
+        </div><!-- End Portfolio Item -->
+
+      </div><!-- End Portfolio Container -->
+
+    </div>
+
+  </div>
+
+</section><!-- /Portfolio Section -->
+
+    
+    
+
+<!-- Services Section -->
+<section id="services" class="services section">
+
+  <!-- Section Title -->
+  <div class="container section-title" data-aos="fade-up">
+    <h2>Key Skills</h2>
+    <table border="1" cellpadding="5" cellspacing="0">
+      <tr>
+          <th>Category</th>
+          <th>Details</th>
+      </tr>
+      <tr>
+          <td><strong>Professional Summary</strong></td>
+          <td>IT Infrastructure and Monitoring Analyst with 3 years of experience in IT infrastructure, cloud platforms, and security monitoring. Skilled in Microsoft 365, Azure AD, network security, firewall management, and compliance (PCI DSS, ISO 27001).</td>
+      </tr>
+      <tr>
+          <td><strong>Cloud Platforms</strong></td>
+          <td>GCP, Microsoft 365, Azure AD, Microsoft Intune</td>
+      </tr>
+      <tr>
+          <td><strong>Security & Compliance</strong></td>
+          <td>PCI DSS, ISO 27001, MFA, DLP, IAM, Conditional Access, Microsoft Defender for Office 365</td>
+      </tr>
+      <tr>
+          <td><strong>Networking</strong></td>
+          <td>Firewall management (SonicWall, Meraki), VLANs, LAN/WAN, Switching, Routing, VPN setup, Network troubleshooting</td>
+      </tr>
+      <tr>
+          <td><strong>System Monitoring & Incident Response</strong></td>
+          <td>SIEM tools, IT governance, security alert monitoring, incident response handling</td>
+      </tr>
+      <tr>
+          <td><strong>Backup & Recovery</strong></td>
+          <td>Acronis, Altaro, Azure Storage, N-Central, OneDrive</td>
+      </tr>
+      <tr>
+          <td><strong>Directory Services</strong></td>
+          <td>Active Directory (Windows Server 2012, 2016, 2019), Azure AD, Group Policies, Security Groups</td>
+      </tr>
+      <tr>
+          <td><strong>Email & Authentication</strong></td>
+          <td>Microsoft 365 Admin Portal, Exchange Server, SPF, DKIM, DMARC</td>
+      </tr>
+      <tr>
+          <td><strong>Help Desk & IT Support</strong></td>
+          <td>Remote troubleshooting, Level 1-3 IT support, printer & scan-to-email setup, IT documentation</td>
+      </tr>
+      <tr>
+          <td><strong>Core Competencies</strong></td>
+          <td>
+              <ul>
+                  <li>Network Troubleshooting</li>
+                  <li>Technical Support</li>
+                  <li>Service Management & SLA</li>
+                  <li>Endpoint Security</li>
+                  <li>Cloud & Backup Solutions</li>
+                  <li>SSL Certificate Management</li>
+              </ul>
+          </td>
+      </tr>
+      <tr>
+          <td><strong>Certifications</strong></td>
+          <td>
+              <ul>
+                  <li>Microsoft Azure Essentials, Cloud Foundation, Introduction to Information Security</li>
+                  <li>CISCO: Cybersecurity, Network Troubleshooting</li>
+                  <li>Network Security: Fortinet NSE 1 & NSE 2</li>
+                  <li>Acronis Cloud Associate & Acronis Cloud Tech</li>
+                  <li>Apex Learning Service Helpdesk & Technical Support</li>
+              </ul>
+          </td>
+      </tr>
+      <tr>
+          <td><strong>Tools & Technologies</strong></td>
+          <td>
+              <ul>
+                  <li>Ticketing: Autotask, Freshworks, ConnectWise, Zoho, MS365 Dynamics</li>
+                  <li>Remote Tools: Datto, GoTo Assist, Meraki, ConnectWise, Splashtop, N-Central</li>
+                  <li>Password Managers: IT Glue, Keeper</li>
+                  <li>Backup: Altaro, Acronis, Azure Storage, N-Central</li>
+                  <li>SIEM & Monitoring: Datto, Splunk, Meraki, N-Central</li>
+              </ul>
+          </td>
+      </tr>
+      <tr>
+          <td><strong>Projects</strong></td>
+          <td>
+              <ul>
+                  <li><strong>Mastercard Cybersecurity Job Simulation:</strong> Designed phishing email simulations, analyzed metrics, and conducted security training.</li>
+                  <li><strong>ANZ Australia Cyber Security Management:</strong> Investigated suspicious emails, performed risk assessments, and analyzed network packet captures.</li>
+              </ul>
+          </td>
+      </tr>
+     
+  </table>
+  
+  
+  </div><!-- End Section Title -->
+  
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Contact</h2>
+      </div><!-- End Section Title -->
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row gy-4">
+
+          <div class="col-lg-16">
+
+            <div class="info-wrap">
+              <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="200">
+                <i class="bi bi-geo-alt flex-shrink-0"></i>
+                <div>
+                  <h3>Address</h3>
+                  <p>Trikuta Nager, Jammu, J&K, India</p>
+                </div>
+              </div><!-- End Info Item -->
+
+              <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="300">
+                <i class="bi bi-telephone flex-shrink-0"></i>
+                <div>
+                  <h3>Call Us</h3>
+                  <a href="tel:+919906102726">+91 9906102726</a>
+                </div>
+              </div><!-- End Info Item -->
+
+              <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="400">
+                <i class="bi bi-envelope flex-shrink-0"></i>
+                <div>
+                  <h3>Email Us</h3>
+                 <a href="mailto:hiremaniksingh@gmail.com"> <p>hiremaniksingh@gmail.com</p> </a>
+                </div>
+              </div><!-- End Info Item -->
+
+            </div>
+          </div>
+
+         
+
+        </div>
+
+      </div>
+
+
+      x
+
+    </section><!-- /Contact Section -->
+
+
+
+
+    
+
+  </main>
+
+
+
+
+
+  
+
+
+  
+
+  <!-- Scroll Top -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+
+  <!-- Preloader -->
+  <div id="preloader"></div>
+
+  <!-- Vendor JS Files -->
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/php-email-form/validate.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/typed.js/typed.umd.js"></script>
+  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
+  <script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
+  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+  <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
+  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+
+  <!-- Main JS File -->
+  <script src="assets/js/main.js"></script>
+
+</body>
+
+</html>
